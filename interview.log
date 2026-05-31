@@ -1,0 +1,36 @@
+2026-05-31 20:10:39,372 - Could not import comtypes.gen, trying to create it.
+2026-05-31 20:10:39,373 - Created comtypes.gen directory: 'C:\Users\Madhur pramod patil\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2026-05-31 20:10:39,373 - Writing __init__.py file: 'C:\Users\Madhur pramod patil\AppData\Roaming\Python\Python313\site-packages\comtypes\gen\__init__.py'
+2026-05-31 20:10:39,391 - Using writeable comtypes cache directory: 'C:\Users\Madhur pramod patil\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2026-05-31 20:10:39,403 - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-05-31 20:10:39,405 - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-05-31 20:10:39,452 - # Generating comtypes.gen.SpeechLib
+2026-05-31 20:10:39,456 - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-05-31 20:10:39,457 - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-05-31 20:10:39,460 - # Generating comtypes.gen.stdole
+2026-05-31 20:10:48,712 - Question: Tell me about yourself.
+2026-05-31 20:10:48,712 - Answer: how are you
+2026-05-31 20:10:48,712 - Feedback: Please elaborate more.
+2026-05-31 20:10:54,788 - STT Failure | Question: Explain OOP concepts.
+2026-05-31 20:11:03,045 - Question: What is polymorphism?
+2026-05-31 20:11:03,045 - Answer: what is polymorphism
+2026-05-31 20:11:03,045 - Feedback: Please elaborate more.
+2026-05-31 20:11:08,154 - STT Failure | Question: Difference between list and tuple?
+2026-05-31 20:11:15,720 - Interview interrupted by user.
+2026-05-31 20:12:08,308 - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Madhur pramod patil\\AppData\\Roaming\\Python\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-31 20:12:08,308 - Using writeable comtypes cache directory: 'C:\Users\Madhur pramod patil\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2026-05-31 20:12:18,503 - Question: Tell me about yourself.
+2026-05-31 20:12:18,503 - Answer: Tamil engineering building student
+2026-05-31 20:12:18,503 - Feedback: Please elaborate more.
+2026-05-31 20:12:26,991 - Question: Explain OOP concepts.
+2026-05-31 20:12:26,992 - Answer: op is basically a Python programming
+2026-05-31 20:12:26,992 - Feedback: Good answer.
+2026-05-31 20:12:33,923 - Question: What is polymorphism?
+2026-05-31 20:12:33,923 - Answer: polymorphism is
+2026-05-31 20:12:33,923 - Feedback: Please elaborate more.
+2026-05-31 20:12:41,614 - Question: Difference between list and tuple?
+2026-05-31 20:12:41,614 - Answer: best is basically the
+2026-05-31 20:12:41,615 - Feedback: Please elaborate more.
+2026-05-31 20:12:53,607 - Question: Why should we hire you?
+2026-05-31 20:12:53,607 - Answer: that's a good question why you should hire me because I
+2026-05-31 20:12:53,607 - Feedback: Good answer.

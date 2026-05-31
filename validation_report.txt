@@ -1,0 +1,19 @@
+VOICE INTERVIEW E2E REPORT
+==================================================
+Question: Tell me about yourself.
+Answer: Tamil engineering building student
+Feedback: Please elaborate more.
+Question: Explain OOP concepts.
+Answer: op is basically a Python programming
+Feedback: Good answer.
+Question: What is polymorphism?
+Answer: polymorphism is
+Feedback: Please elaborate more.
+Question: Difference between list and tuple?
+Answer: best is basically the
+Feedback: Please elaborate more.
+Question: Why should we hire you?
+Answer: that's a good question why you should hire me because I
+Feedback: Good answer.
+
+STATUS : PASSED
